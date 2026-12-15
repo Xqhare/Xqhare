@@ -61,7 +61,7 @@ I count the [`futures`](https://crates.io/crates/futures) and [`libc`](https://c
 
 ## About Me
 
-- I'm self-taught in Rust and Python, with some classical education in JavaScript and MySQL.
+- I'm self-taught in Rust, Python and a little C, with some classical education in JavaScript and MySQL.
 - I'm a self-taught programmer, always eager to learn.
 - Currently, I'm solving problems only I have and make for myself.
 - I'm creating bugs since first programming an auto-miner, using Lua, in a Minecraft mod called `ComputerCraft` sometime in the early 2010s.
@@ -101,6 +101,9 @@ I count the [`futures`](https://crates.io/crates/futures) and [`libc`](https://c
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" height="40" alt="markdown logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
+  <img width="12" />
 </div>
 
 ## Featured Projects
