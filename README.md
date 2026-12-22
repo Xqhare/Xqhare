@@ -126,7 +126,7 @@ Ananke is a terminal todo app for UNIX systems. It serves as an extended usage e
 
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/pin/?username=Xqhare&repo=thoth&theme=radical)
 
-Thoth is a Unicode grapheme separation library. Thanks to it I now have a love-hate relationship if Unicode! (It's complicated, don't ask.)
+Thoth is a Unicode grapheme separation library. Thanks to it I now have a love-hate relationship with Unicode! (It's complicated, don't ask.)
 
 ---
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/pin/?username=Xqhare&repo=talos&theme=radical)
