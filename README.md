@@ -8,21 +8,21 @@ My programming journey started in the early 2010s with the Minecraft mod "Comput
 I spend almost an entire day trying to follow tutorials on how to make a simple auto-miner.
 After some tinkering I still remember the excitement when I finally got it to move, only to realize I had put in two variables the wrong way around and the autominer started digging straight down instead of forwards.
 
-After this I enrolled in the media course in my high-school. During A-levels, our teacher started out with us building webistes using HTML and CSS only, after which he introduced us to JavaScript and MySQL as a database.
+After this I enrolled in the media course in my high-school. During A-levels, our teacher started out with us building websites using HTML and CSS only, after which he introduced us to JavaScript and MySQL as a database.
 I spend a short time studying IT-Security where I had my first experience with using Linux and writing bash. 
 
 After dropping out I transitioned to using Python for a few small scripts here and there.
 In 2020, as the pandemic hit, I found myself with free time on my hands and decided to give programming a real try.
 One of my oldest fascinations was the idea of software that generates a story, like in RimWorld or Dwarf Fortress, so I started the randomiserProject you can find in my repos.
 
-I worked on and off on that project until, in 2022, I decided to switch things up. I made the move from windows to linux as my main (and since then really only) operating system. First to Pop_OS! and Ubuntu, but now I am just running Debian stable everywhere.
+I worked on and off on that project until, in 2022, I decided to switch things up. I made the move from windows to Linux as my main (and since then really only) operating system. First to Pop_OS! and Ubuntu, but now I am just running Debian stable everywhere.
 
 In 2026 I made another decision to widen my horizons and bought myself a small ThinkCenter to use as my Home-Lab. So now I also dabble in Networking, Security and IT Operations as well.
 I host my own [blog](https://blog.xqhare.net) and [website](https://xqhare.net), as well as my own private git server and many other things on there!
 
 When I switched to using Linux, I was also "converted" to the church of rust by an acquaintance of mine who had evangelised it to me for a few months.
 
-During that time I also picked up neovim as my code editor.
+During that time I also picked up Neovim as my code editor.
 
 As I learned rust I felt I was learning the language, while also learning how to use every crate I was relying on.
 
@@ -52,6 +52,7 @@ I count the [`futures`](https://crates.io/crates/futures) and [`libc`](https://c
 - [Hades](https://github.com/xqhare/hades) - A library like the [signal-hook](https://crates.io/crates/signal-hook) crate, but a lot simpler
 - [Hermes](https://github.com/xqhare/hermes) - A custom (and conceptually stupid but working) IPC Library
 - [Horae](https://github.com/xqhare/horae) - A basic time and date library
+- [Lono](https://github.com/xqhare/lono) - An audio backend linking [miniaudio](https://miniaud.io/index.html) (written mostly in C, with a small rust wrapper)
 - [Nabu](https://github.com/xqhare/nabu) - Library for reading and writing `.xff` files (My own binary-file specification)
 - [Neith](https://github.com/xqhare/neith) - A database (Old project, not in use and in need of a major rewrite to be useful)
 - [Mawu](https://github.com/xqhare/mawu) - A library for reading and writing `.json`, `.toml` and `.csv` files
@@ -123,9 +124,9 @@ Ananke is a terminal todo app for UNIX systems. It serves as an extended usage e
 
 ---
 
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/pin/?username=Xqhare&repo=athena&theme=radical)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/pin/?username=Xqhare&repo=thoth&theme=radical)
 
-Athena is a collection of small, but useful code like compression and checksums. It also reexports `XffValue`, the central value type my ecosystem is built around.
+Thoth is a Unicode grapheme separation library. Thanks to it I now have a love-hate relationship if Unicode! (It's complicated, don't ask.)
 
 ---
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/pin/?username=Xqhare&repo=talos&theme=radical)
@@ -135,7 +136,7 @@ Talos is a custom TUI library that I made for fun. It is actually extremely perf
 ---
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/pin/?username=Xqhare&repo=horae&theme=radical)
 
-Everybody always talks about how hard Time & Date is. I had to find that out myself, and yes, they are right.
+Horae, my date and time library, thought me one thing: Everybody is right in saying "Don't mess with timezones!"
 
 ---
 
